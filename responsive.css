@@ -1,0 +1,167 @@
+/* ==========================================================================
+   RESPONSIVE.CSS - MEDIA QUERIES FOR ALL SCREEN SIZES
+   ========================================================================== */
+
+/* Laptop & Large Tablet (<= 1199px) */
+@media screen and (max-width: 1199px) {
+  .hero-huge-title {
+    font-size: clamp(60px, 12vw, 130px);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonial-card {
+    min-width: calc(50% - 14px);
+  }
+
+  .skills-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+/* Tablet (<= 991px) */
+@media screen and (max-width: 991px) {
+  .navbar {
+    width: calc(100% - 2rem);
+    padding: 12px 20px;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 300px;
+    height: 100vh;
+    background: #080B09;
+    border-left: 1px solid var(--border-color);
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    gap: 28px;
+    transition: right var(--transition-normal);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8);
+  }
+
+  .nav-menu.open {
+    right: 0;
+  }
+
+  .nav-toggle-btn {
+    display: block;
+    z-index: 1000;
+  }
+
+  .hero-side-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .hero-side-left, .hero-side-right {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .role-tag {
+    justify-content: center;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .lightbox-content {
+    grid-template-columns: 1fr;
+    max-height: 85vh;
+    overflow-y: auto;
+  }
+
+  .lightbox-img-box {
+    height: 300px;
+  }
+}
+
+/* Mobile Devices (<= 767px) */
+@media screen and (max-width: 767px) {
+  .container {
+    padding: 0 1.25rem;
+  }
+
+  .section-padding {
+    padding: 70px 0;
+  }
+
+  .hero-top-row {
+    gap: 10px;
+  }
+
+  .pill-btn {
+    padding: 10px 18px;
+    font-size: 0.8rem;
+  }
+
+  .hero-huge-title {
+    font-size: clamp(40px, 14vw, 80px);
+    bottom: -10px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-card {
+    min-width: 100%;
+  }
+
+  .contact-box {
+    padding: 50px 20px;
+  }
+
+  .social-links-grid {
+    gap: 10px;
+  }
+
+  .social-pill-btn {
+    padding: 10px 16px;
+    font-size: 0.8rem;
+  }
+
+  .contact-cta-huge {
+    padding: 16px 30px;
+    font-size: 0.95rem;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Small Mobile (<= 480px) */
+@media screen and (max-width: 480px) {
+  .stat-card {
+    padding: 20px;
+  }
+
+  .stat-number {
+    font-size: 2.2rem;
+  }
+
+  .about-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

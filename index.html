@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya • Premium Graphic & Product Designer Portfolio</title>
+  <meta name="description" content="Award-winning dark luxury portfolio of Aditya, specializing in Brand Identity, 3D Design, Movie Posters, and GenAI Prompting." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Manrope & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6.5.1 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS Modules -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/animations.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Ambient Background Layer -->
+  <div class="bg-ambient-layer">
+    <div class="ambient-noise"></div>
+    <div class="ambient-glow-ball ambient-glow-1"></div>
+    <div class="ambient-glow-ball ambient-glow-2"></div>
+  </div>
+
+  <!-- Custom Glowing Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Fullscreen Preloader -->
+  <div id="preloader">
+    <div class="preloader-counter" id="preloaderCount">0%</div>
+    <div class="preloader-bar-bg">
+      <div class="preloader-bar-fill" id="preloaderFill"></div>
+    </div>
+    <div class="preloader-text">Loading Experience</div>
+  </div>
+
+  <!-- Sticky Glassmorphism Header Bar -->
+  <header class="navbar">
+    <a href="#hero" class="nav-brand">
+      <span class="brand-dot"></span>
+      ADITYA
+    </a>
+
+    <ul class="nav-menu">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <button class="nav-cta-btn book-call-btn magnetic-btn">
+      <i class="fas fa-calendar-alt"></i> Book a Call
+    </button>
+
+    <button class="nav-toggle-btn" id="navToggleBtn" aria-label="Toggle Navigation Menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        
+        <!-- Top Pill Buttons Row -->
+        <div class="hero-top-row">
+          <a href="#portfolio" class="pill-btn magnetic-btn">
+            <i class="fas fa-chevron-right"></i> See my work
+          </a>
+          <a href="#services" class="pill-btn magnetic-btn">
+            <i class="fas fa-shopping-bag"></i> My services
+          </a>
+          <a href="#contact" class="pill-btn magnetic-btn book-call-btn">
+            <i class="fas fa-check-circle"></i> Book a service
+          </a>
+        </div>
+
+        <!-- Center Stage 3D Character Illustration & Huge Typography -->
+        <div class="hero-center-stage">
+          <div class="hero-glow-bg"></div>
+
+          <!-- 3D Character Avatar SVG -->
+          <div class="hero-character-box">
+            <img src="/assets/images/hero-character.svg" alt="3D Designer Character Avatar - Aditya" />
+          </div>
+
+          <!-- Huge Designer Name Overlay -->
+          <h1 class="hero-huge-title">
+            <span class="hero-title-subtext">D E S I G N</span>
+            Aditya
+          </h1>
+        </div>
+
+        <!-- Side Text Columns -->
+        <div class="hero-side-grid">
+          <div class="hero-side-left">
+            <div class="hero-role-tags">
+              <span class="role-tag">Graphic Designer</span>
+              <span class="role-tag">Brand Identity</span>
+              <span class="role-tag">Product Designer</span>
+              <span class="role-tag">Creative Developer</span>
+            </div>
+          </div>
+
+          <div class="hero-side-right">
+            <p>
+              Hi, I'm Aditya, a graphic designer, product designer, and brand illustrator passionate about crafting result-driven designs and giving your products an interesting story and look.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Software Tools Ticker Banner -->
+      <div class="software-tools-banner">
+        <div class="software-ticker">
+          <div class="software-item"><i class="fab fa-figma"></i> Figma</div>
+          <div class="software-item"><i class="fas fa-palette"></i> Photoshop</div>
+          <div class="software-item"><i class="fas fa-pen-nib"></i> Illustrator</div>
+          <div class="software-item"><i class="fas fa-cubes"></i> Blender</div>
+          <div class="software-item"><i class="fas fa-film"></i> After Effects</div>
+          <div class="software-item"><i class="fas fa-video"></i> Premiere Pro</div>
+          <div class="software-item"><i class="fas fa-paint-brush"></i> Canva</div>
+          <div class="software-item"><i class="fas fa-tasks"></i> Asana</div>
+          <div class="software-item"><i class="fab fa-dropbox"></i> Dropbox</div>
+          <div class="software-item"><i class="fas fa-table"></i> Airtable</div>
+          <div class="software-item"><i class="fas fa-robot"></i> GenAI Studio</div>
+          <!-- Duplicate for seamless ticker loop -->
+          <div class="software-item"><i class="fab fa-figma"></i> Figma</div>
+          <div class="software-item"><i class="fas fa-palette"></i> Photoshop</div>
+          <div class="software-item"><i class="fas fa-pen-nib"></i> Illustrator</div>
+          <div class="software-item"><i class="fas fa-cubes"></i> Blender</div>
+          <div class="software-item"><i class="fas fa-film"></i> After Effects</div>
+          <div class="software-item"><i class="fas fa-video"></i> Premiere Pro</div>
+          <div class="software-item"><i class="fas fa-paint-brush"></i> Canva</div>
+          <div class="software-item"><i class="fas fa-tasks"></i> Asana</div>
+          <div class="software-item"><i class="fab fa-dropbox"></i> Dropbox</div>
+          <div class="software-item"><i class="fas fa-table"></i> Airtable</div>
+          <div class="software-item"><i class="fas fa-robot"></i> GenAI Studio</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="about-grid">
+          
+          <div class="about-text-content">
+            <div class="section-label">01 // ABOUT ME</div>
+            <h2 class="section-title">
+              Crafting incredible, impactful, satisfactory designs, brand identities and many more...
+            </h2>
+            <p>
+              Design is not just about pictures, words, logo, color and typography; it is a way of telling a brand's story, communicating ideas, identifying real problems, and providing memorable solutions to those who need it. Crafting and curating remarkable designs and branding is what I do best.
+            </p>
+          </div>
+
+          <div class="about-stats-grid">
+            <div class="stat-card">
+              <div class="stat-number" data-target="5" data-suffix="+">0</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="180" data-suffix="+">0</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="98" data-suffix="%">0</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="15" data-suffix="+">0</div>
+              <div class="stat-label">Design Awards</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SERVICES SECTION ("What I Do") -->
+    <section id="services" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">02 // SERVICES</div>
+          <h2 class="section-title">What I Do</h2>
+          <p class="section-desc">
+            I'm a UI/UX designer and website developer, crafting high-performance digital experiences, clean brand identities, and modern web applications with precision and strategy.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <!-- Card 1 -->
+          <div class="service-card">
+            <div>
+              <div class="service-thumb">
+                <img src="/assets/images/service-brand-identity.svg" alt="Brand Identity & Logo Design" />
+              </div>
+              <h3 class="service-title">Brand Identity &amp; Logo Design</h3>
+              <p class="service-desc">Complete brand guidelines, memorable logo suites, typography systems, and color strategies for modern companies.</p>
+            </div>
+            <div class="service-info" style="margin-top: 20px;">
+              <span></span>
+              <button class="service-arrow-btn" aria-label="Explore Brand Identity">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-card">
+            <div>
+              <div class="service-thumb">
+                <img src="/assets/images/service-social-media.svg" alt="Social Media Ads & Design" />
+              </div>
+              <h3 class="service-title">Social Media Ads / Design</h3>
+              <p class="service-desc">High-converting carousel graphics, promo campaign banners, and sleek social media visual architectures.</p>
+            </div>
+            <div class="service-info" style="margin-top: 20px;">
+              <span></span>
+              <button class="service-arrow-btn" aria-label="Explore Social Media Ads">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-card">
+            <div>
+              <div class="service-thumb">
+                <img src="/assets/images/service-youtube.svg" alt="YouTube Thumbnails" />
+              </div>
+              <h3 class="service-title">YouTube Thumbnails</h3>
+              <p class="service-desc">Viral-worthy, high CTR thumbnail graphics engineered to boost click-through rates and channel growth.</p>
+            </div>
+            <div class="service-info" style="margin-top: 20px;">
+              <span></span>
+              <button class="service-arrow-btn" aria-label="Explore YouTube Thumbnails">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="service-card">
+            <div>
+              <div class="service-thumb">
+                <img src="/assets/images/service-movie-posters.svg" alt="Movie Posters & Album Covers" />
+              </div>
+              <h3 class="service-title">Movie Posters / Album Covers</h3>
+              <p class="service-desc">Cinematic visual key art, film posters, music album covers, and editorial magazine layouts.</p>
+            </div>
+            <div class="service-info" style="margin-top: 20px;">
+              <span></span>
+              <button class="service-arrow-btn" aria-label="Explore Movie Posters">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="service-card">
+            <div>
+              <div class="service-thumb">
+                <img src="/assets/images/service-sports.svg" alt="Sports Design" />
+              </div>
+              <h3 class="service-title">Sports Design</h3>
+              <p class="service-desc">High-energy esports game day graphics, jersey branding, athlete match day posters, and fan merchandise.</p>
+            </div>
+            <div class="service-info" style="margin-top: 20px;">
+              <span></span>
+              <button class="service-arrow-btn" aria-label="Explore Sports Design">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="service-card">
+            <div>
+              <div class="service-thumb">
+                <img src="/assets/images/service-ai-prompts.svg" alt="AI Prompt For Design" />
+              </div>
+              <h3 class="service-title">AI Prompt For Design &amp; Others</h3>
+              <p class="service-desc">Advanced GenAI prompt architecture, custom LoRA aesthetic tuning, and AI-assisted creative workflows.</p>
+            </div>
+            <div class="service-info" style="margin-top: 20px;">
+              <span></span>
+              <button class="service-arrow-btn" aria-label="Explore AI Prompt Design">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">03 // PORTFOLIO</div>
+          <h2 class="section-title">Featured Works</h2>
+          <p class="section-desc">
+            A curated showcase of recent branding, editorial posters, 3D renders, and digital artwork.
+          </p>
+        </div>
+
+        <!-- Filter Category Tabs -->
+        <div class="portfolio-filter-tabs">
+          <button class="filter-tab-btn active" data-filter="all">All Projects</button>
+          <button class="filter-tab-btn" data-filter="branding">Brand Identity</button>
+          <button class="filter-tab-btn" data-filter="posters">Posters &amp; Albums</button>
+          <button class="filter-tab-btn" data-filter="sports">Sports &amp; Gaming</button>
+          <button class="filter-tab-btn" data-filter="3d">UI &amp; 3D Render</button>
+          <button class="filter-tab-btn" data-filter="thumbnails">Thumbnails</button>
+        </div>
+
+        <!-- Masonry Grid Container -->
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Dynamically Populated by portfolio.js -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">04 // EXPERTISE</div>
+          <h2 class="section-title">Technical Mastery</h2>
+          <p class="section-desc">
+            Mastery across industry-standard design tools, 3D suites, and front-end creative technologies.
+          </p>
+        </div>
+
+        <div class="skills-container">
+
+          <!-- Photoshop -->
+          <div class="skill-item" data-percent="98%">
+            <div class="skill-header">
+              <span class="skill-title"><i class="fas fa-palette"></i> Adobe Photoshop</span>
+              <span class="skill-percent">98%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- Illustrator -->
+          <div class="skill-item" data-percent="95%">
+            <div class="skill-header">
+              <span class="skill-title"><i class="fas fa-pen-nib"></i> Adobe Illustrator</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- Figma -->
+          <div class="skill-item" data-percent="96%">
+            <div class="skill-header">
+              <span class="skill-title"><i class="fab fa-figma"></i> Figma / UI UX</span>
+              <span class="skill-percent">96%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- After Effects -->
+          <div class="skill-item" data-percent="88%">
+            <div class="skill-header">
+              <span class="skill-title"><i class="fas fa-film"></i> After Effects</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- Premiere Pro -->
+          <div class="skill-item" data-percent="85%">
+            <div class="skill-header">
+              <span class="skill-title"><i class="fas fa-video"></i> Premiere Pro</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- HTML5 -->
+          <div class="skill-item" data-percent="92%">
+            <div class="skill-header">
+              <span class="skill-title"><i class="fab fa-html5"></i> HTML5 / CSS3</span>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="skill-item" data-percent="90%">
+            <div class="skill-header">
+              <span class="skill-title"><i class="fab fa-js"></i> JavaScript (ES6+)</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- Blender 3D -->
+          <div class="skill-item" data-percent="84%">
+            <div class="skill-header">
+              <span class="skill-title"><i class="fas fa-cubes"></i> Blender 3D</span>
+              <span class="skill-percent">84%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">05 // TESTIMONIALS</div>
+          <h2 class="section-title">Client Feedback</h2>
+          <p class="section-desc">
+            What global founders, creative directors, and brand strategists say about working together.
+          </p>
+        </div>
+
+        <div class="testimonials-wrapper">
+          <div class="testimonial-track" id="testimonialTrack">
+
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+              <div>
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-quote">
+                  "Aditya completely revamped our brand identity system and gaming tournament key art. The level of detail, 3D lighting depth, and lightning speed delivery blew our team away."
+                </p>
+              </div>
+              <div class="testimonial-client">
+                <img src="/assets/images/client-1.svg" alt="Marcus Vance" class="client-avatar" />
+                <div>
+                  <div class="client-name">Marcus Vance</div>
+                  <div class="client-role">Founder, Shott Esports</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+              <div>
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-quote">
+                  "Working with Aditya on our YouTube channel branding and thumbnail architecture increased our video CTR by over 240% within the first month alone."
+                </p>
+              </div>
+              <div class="testimonial-client">
+                <img src="/assets/images/client-2.svg" alt="Elena Rostova" class="client-avatar" />
+                <div>
+                  <div class="client-name">Elena Rostova</div>
+                  <div class="client-role">Head of Content, Bloom Media</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+              <div>
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-quote">
+                  "An exceptional designer who understands both luxury aesthetic principles and user conversion strategy. The 3D product renders were world-class."
+                </p>
+              </div>
+              <div class="testimonial-client">
+                <img src="/assets/images/client-3.svg" alt="David Sterling" class="client-avatar" />
+                <div>
+                  <div class="client-name">David Sterling</div>
+                  <div class="client-role">Creative Director, Nocturne</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="testimonial-controls">
+            <button class="slider-arrow-btn" id="prevTestimonial" aria-label="Previous Testimonial">
+              <i class="fas fa-arrow-left"></i>
+            </button>
+            <button class="slider-arrow-btn" id="nextTestimonial" aria-label="Next Testimonial">
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-padding contact-section">
+      <div class="container">
+        
+        <div class="contact-box">
+          <div class="section-label">06 // CONTACT ME</div>
+          <h2 class="contact-title">Let's Work Together</h2>
+          <p style="max-width: 540px; margin: 0 auto; font-size: 1.1rem; color: #BDBDBD;">
+            Have a project in mind, an upcoming brand launch, or need elite design consultation? Let's build something unforgettable.
+          </p>
+
+          <!-- Social Links Pill Row -->
+          <div class="social-links-grid">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill-btn">
+              <i class="fab fa-instagram"></i> Instagram
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-pill-btn">
+              <i class="fab fa-facebook-f"></i> Facebook
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill-btn">
+              <i class="fab fa-linkedin-in"></i> LinkedIn
+            </a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="social-pill-btn">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-pill-btn">
+              <i class="fab fa-pinterest"></i> Pinterest
+            </a>
+            <a href="mailto:aditya.design@example.com" class="social-pill-btn">
+              <i class="fas fa-envelope"></i> Email
+            </a>
+          </div>
+
+          <!-- Large CTA Button -->
+          <button class="contact-cta-huge magnetic-btn">
+            Book a Project <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-copy">
+        &copy; 2026 Aditya Design. All rights reserved. Crafting luxury experiences.
+      </div>
+      <div class="footer-back-to-top" id="backToTop">
+        BACK TO TOP <i class="fas fa-arrow-up"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal Container -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close-btn" id="lightboxClose" aria-label="Close Project Modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="lightbox-img-box">
+        <img src="" id="lightboxImg" alt="Project Preview Detail" />
+      </div>
+      <div class="lightbox-info-box">
+        <div>
+          <span id="lightboxCategory" style="font-family: 'Space Grotesk', sans-serif; font-size: 0.85rem; color: #17D85D; font-weight: 700; text-transform: uppercase;"></span>
+          <h2 id="lightboxTitle" style="font-size: 2rem; margin: 10px 0 16px;"></h2>
+          <p id="lightboxDesc" style="line-height: 1.7; color: #BDBDBD; margin-bottom: 24px;"></p>
+        </div>
+        <div>
+          <h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 0.9rem; color: #808080; text-transform: uppercase; margin-bottom: 12px;">Tools &amp; Stack</h4>
+          <div id="lightboxTools" style="display: flex; gap: 8px; flex-wrap: wrap;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CDN Script Libraries -->
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
+
+  <!-- Custom Scripts -->
+  <script src="/assets/js/cursor.js"></script>
+  <script src="/assets/js/scroll.js"></script>
+  <script src="/assets/js/animations.js"></script>
+  <script src="/assets/js/portfolio.js"></script>
+  <script src="/assets/js/main.js"></script>
+
+</body>
+</html>

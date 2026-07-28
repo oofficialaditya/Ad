@@ -1,0 +1,105 @@
+/* ==========================================================================
+   ANIMATIONS.CSS - KEYFRAMES & MICRO-INTERACTIONS
+   ========================================================================== */
+
+/* Software Banner Infinite Scroll */
+@keyframes scrollTicker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Character Floating 3D Bobbing */
+@keyframes floatCharacter {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(1deg);
+  }
+}
+
+.hero-character-box {
+  animation: floatCharacter 6s ease-in-out infinite;
+}
+
+/* Radial Glow Pulse */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+}
+
+.hero-glow-bg {
+  animation: pulseGlow 5s ease-in-out infinite;
+}
+
+/* Green Glow Outline Pulse */
+@keyframes borderGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(23, 216, 93, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(23, 216, 93, 0.6);
+  }
+}
+
+.pulse-border {
+  animation: borderGlowPulse 3s infinite;
+}
+
+/* Text Shimmer Effect */
+@keyframes textShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-text {
+  background: linear-gradient(90deg, #FFFFFF 0%, #17D85D 50%, #FFFFFF 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: textShimmer 4s linear infinite;
+}
+
+/* Magnetic Button Subtle Ripple */
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(23, 216, 93, 0.4);
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* Fade in up utilities */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
